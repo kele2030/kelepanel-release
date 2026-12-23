@@ -8,7 +8,13 @@
 
 ## 主控在线升级
 
-正式版发布后，主控后台的更新源地址可以填写：
+测试环境固定更新源地址（随已验证的候选版本发布自动更新）：
+
+```
+https://github.com/kele2030/kelepanel-release/releases/download/testing
+```
+
+正式版发布后，生产主控后台的更新源地址可以填写：
 
 ```
 https://github.com/kele2030/kelepanel-release/releases/latest/download
